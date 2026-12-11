@@ -5,7 +5,6 @@ requires-python = ">=3.14.9"
 
 dependencies = [
     "backoff",
-    "certifi>=2026.10.19",
     "click",
     "codetiming",
     "papaya-iiif",
@@ -19,6 +18,11 @@ dev = [
     "pytest",
     "pytest-cov",
     "pytest-mock",
+]
+
+[tool.uv]
+constraint-dependencies = [
+    "certifi>=2026.10.19",
 ]
 
 [project.scripts]
