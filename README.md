@@ -84,7 +84,7 @@ Tests are written using the [pytest] framework. To install the testing
 dependencies, run:
 
 ```bash
-pip install -e . --group test
+pip install -e . --group dev
 ```
 
 Then run the test suite:
